@@ -1,0 +1,11 @@
+n = int(input('Enter an integer: '))
+
+while n != 1:
+    if n%2 == 0:
+        print('n:', n, 'is even, dividing by 2')
+        n/=2
+    elif n>1 and n%2==1:
+        n = 3*n + 1
+        print('n:', n, 'is odd and more than 1, multiplying by 3 then adding 1')
+
+print('n is now', n)
